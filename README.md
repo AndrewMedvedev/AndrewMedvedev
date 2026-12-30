@@ -1,41 +1,45 @@
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1800&color=735BF7&background=FF000000&width=500&lines=Hi+there%2C+I+am+italiano" alt="Typing SVG" /></a>
-<p align="center">
-        <!-- Intro -->
-        </samp>
-        I study at the university
-        <br>
-        I like programming, especially reading documentation
-        <br>
-        I want to become a backend developer, every day I get closer to my goal!
-        </samp>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/terminal-dark.svg">
+  <img src="assets/profile/terminal-light.svg" alt="Andrew Medvedev — Backend &amp; AI Engineer" width="100%">
+</picture>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1800&color=A0FF49&background=FF000000&width=500&lines=Stack" alt="Typing SVG" /></a>
-<br>
+<a href="https://t.me/andremedvdv"><img src="assets/profile/telegram.svg" alt="Open Telegram" width="200"></a>
 
+<details>
+<summary>Profile, skills and current interests · text version</summary>
 
+**Name** — Andrew Medvedev
 
-<p align="center">
- <code><img title="vs code" height="40" src="images/icons8-код-визуальной-студии-2019-240 (1).png"></code>
- <code><img title="python" height="40" src="images/python-original.svg"></code>
- <code><img title="fastapi" height="40" src="images/fastapi.svg"></code>
- <code><img title="git" height="40" src="images/git-original.svg"></code>
- <code><img title="github" height="40" src="images/45_github-tile.e1be128b4e.svg"></code>
- <code><img title="github actions" height="40" src="images/GitHub Actions.png"></code>
- <code><img title="poetry" height="40" src="images/Python Poetry.png"></code>
- <code><img title="postgresql" height="40" src="images/postgresql.svg"></code>
- <code><img title="redis" height="40" src="images/redis_plain_wordmark_logo_icon_14635.png"></code>
- <code><img title="docker" height="40" src="images/icons8-docker-100.png"></code>
- <code><img title="postman" height="40" src="images/icons8-postman-is-the-only-complete-api-development-environment-96.png"></code>
- 
+**Role** — Backend & AI Engineer
 
-<br>
+**Focus** — Python · Software Architecture · Applied AI
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1800&color=FF49B2&background=FF000000&width=500&lines=Connect+with+me" alt="Typing SVG" /></a>
-<div align="center">
-<a href="https://t.me/andremedvdv" target="_blank">
-<img src="images/icons8-логотип-telegram-48.png" />
-</a>
-<a href="https://vk.com/wished4" target="_blank">
-<img src="images/icons8-vkontakte-48.png" />
-</a>
+**Backend** — FastAPI · asyncio · Pydantic · SQLAlchemy
+
+**Design** — DDD · Clean Architecture
+
+**Data** — PostgreSQL · Redis · S3
+
+**Jobs** — RabbitMQ · TaskIQ
+
+**AI & Search** — LangGraph · MCP · Qdrant · RAG · Reranking
+
+**Infra** — Docker · Nginx · GitHub Actions
+
+**Monitoring** — Grafana · Prometheus · Loki · Alloy
+
+**Current interests**
+
+- AI agent harnesses
+- Context engineering
+- LLM inference and token efficiency
+- Distributed systems architecture
+
+</details>
+
+### `❯ github activity`
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/activity-dark.svg">
+  <img src="assets/profile/activity-light.svg" alt="GitHub contributions, active days and public repositories" width="100%">
+</picture>
