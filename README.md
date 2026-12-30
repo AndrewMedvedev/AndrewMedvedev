@@ -4,4 +4,3 @@
 </picture>
 
 <a href="https://t.me/andremedvdv"><img src="assets/profile/telegram.svg" alt="Open Telegram" width="200"></a>
-
